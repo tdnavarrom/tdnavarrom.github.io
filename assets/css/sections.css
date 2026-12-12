@@ -854,3 +854,7 @@
 .cert-group[hidden] { display: none; }
 /* Spacing between the two groups when both are visible */
 .cert-group + .cert-group:not([hidden]) { margin-top: 2rem; }
+
+/* Credential verification link inside cert meta line */
+.cert-verify { color: var(--accent); text-decoration: none; }
+.cert-verify:hover { text-decoration: underline; }

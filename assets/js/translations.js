@@ -29,7 +29,7 @@ const translations = {
       ctf:    { title: 'CTF Participant',
         b1: 'Participated in NorthSec 2024 and NorthSec 2025 CTFs.',
         b2: 'Participated in PolyPwn 2025 and 2026 CTF (3rd place in the 2026 edition).',
-        b3: 'Participated in @HAck 2024 CTF.' },
+        b3: 'Participated in @Hack 2024 CTF.' },
       athack: { title: '@Hack CTF Organizer',
         b1: 'Helped organize the @Hack CTF event with over 300 participants.',
         b2: 'Gave support on challenges and guided participants throughout the competition.' },
@@ -99,7 +99,7 @@ const translations = {
       title: 'Languages',
       nativeBadge: 'Native', fluentBadge: 'Fluent · C1', intermediateBadge: 'Intermediate · B1', basicBadge: 'Basic'
     },
-    certs: { title: 'Certifications & Training', all: 'All', certified: 'Certifications', courses: 'Courses & Training' },
+    certs: { title: 'Certifications & Training', all: 'All', certified: 'Certifications', courses: 'Courses & Training', verify: 'Verify on Credly' },
     contact: {
       title: 'Get in Touch',
       sub: "Whether it's a research collaboration, job opportunity, or just to say hello — my inbox is open."
@@ -130,7 +130,7 @@ const translations = {
       ctf:    { title: 'Participante en CTFs',
         b1: 'Participé en los CTFs NorthSec 2024 y 2025.',
         b2: 'Participé en PolyPwn 2025 y 2026 (3er puesto en la edición 2026).',
-        b3: 'Participé en el CTF @HAck 2024.' },
+        b3: 'Participé en el CTF @Hack 2024.' },
       athack: { title: 'Organizador del CTF @Hack',
         b1: 'Ayudé a organizar el evento CTF @Hack con más de 300 participantes.',
         b2: 'Brindé soporte en retos y acompañé a los participantes durante la competencia.' },
@@ -200,7 +200,7 @@ const translations = {
       title: 'Idiomas',
       nativeBadge: 'Nativo', fluentBadge: 'Fluido · C1', intermediateBadge: 'Intermedio · B1', basicBadge: 'Básico'
     },
-    certs: { title: 'Certificaciones y formación', all: 'Todos', certified: 'Certificaciones', courses: 'Cursos y formación' },
+    certs: { title: 'Certificaciones y formación', all: 'Todos', certified: 'Certificaciones', courses: 'Cursos y formación', verify: 'Verificar en Credly' },
     contact: {
       title: '¡Hablemos, parce!',
       sub: 'Si querés hablar de investigación, oportunidades laborales o simplemente saludar — mi bandeja está abierta.'
@@ -231,7 +231,7 @@ const translations = {
       ctf:    { title: 'Participant aux CTFs',
         b1: 'Participation aux CTFs NorthSec 2024 et 2025.',
         b2: 'Participation à PolyPwn 2025 et 2026 (3e place en 2026).',
-        b3: 'Participation au CTF @HAck 2024.' },
+        b3: 'Participation au CTF @Hack 2024.' },
       athack: { title: 'Organisateur du CTF @Hack',
         b1: "Contribution à l'organisation du CTF @Hack avec plus de 300 participants.",
         b2: 'Soutien aux participants sur les challenges tout au long de la compétition.' },
@@ -301,7 +301,7 @@ const translations = {
       title: 'Langues',
       nativeBadge: 'Natif', fluentBadge: 'Courant · C1', intermediateBadge: 'Intermédiaire · B1', basicBadge: 'Notions de base'
     },
-    certs: { title: 'Certifications et formations', all: 'Tous', certified: 'Certifications', courses: 'Cours et formations' },
+    certs: { title: 'Certifications et formations', all: 'Tous', certified: 'Certifications', courses: 'Cours et formations', verify: 'Vérifier sur Credly' },
     contact: {
       title: 'Contactez-moi',
       sub: 'Que ce soit pour une collaboration de recherche, une opportunité professionnelle, ou simplement pour dire bonjour — ma boîte mail est ouverte.'
